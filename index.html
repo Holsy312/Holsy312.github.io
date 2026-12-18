@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oliver Holdsworth CV</title>
+<meta name="claude:search" content="A personal CV website with a switch at the top that reframes the same career through an engineering, data or governance lens. Choosing a lens changes the headline, key figures, skills and the order of projects, and greys out less relevant roles. Swiss-style layout with very large numerals, black type on white, thick rules and red accents. Also an online résumé, portfolio or personal homepage.">
+<meta name="description" content="Data engineering, BI and regulatory reporting in higher education.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0a0a0a,#f1f1f1);--grey:light-dark(#646464,#a6a6a6);--rule:light-dark(#d6d6d6,#2e2e2e);--soft:light-dark(#efefef,#1c1c1c);--red:light-dark(#e4002b,#ff5468)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(min(5vw,64px),16px)}
+.num{font-stretch:112%;font-weight:800;line-height:.95;letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sec{border-top:12px solid var(--ink)}
+.sec>.wrap{padding-block:36px 56px}
+.sec>.wrap>h2{font-size:clamp(32px,4vw,48px)}
+.note{color:var(--grey);font-size:14px;margin:10px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-top:12px solid var(--ink)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;padding-block:28px 20px}
+.top h1{font-size:clamp(34px,5vw,52px)}
+.top p{margin:8px 0 0;color:var(--grey);font-weight:500}
+.top nav{display:flex;flex-wrap:wrap;gap:0 22px;font-weight:700}
+.top nav a{text-decoration:none;display:inline-block;padding-block:10px}
+.top nav a:hover{text-decoration:underline}
+</style>
+<header class="top"><div class="wrap">
+  <div>
+    <h1>Oliver Holdsworth</h1>
+    <p>Data and Compliance Manager, London Studio Centre · London</p>
+  </div>
+  <nav aria-label="Sections">
+    <a href="#work" data-go="work">Work</a>
+    <a href="#career" data-go="career">Career</a>
+    <a href="#contact" data-go="contact">Contact</a>
+    <a href="cv/Oliver-Holdsworth-CV.pdf" id="cv-link">CV (PDF)</a>
+  </nav>
+</div></header>
+
+<style>
+.lens{position:sticky;top:0;z-index:5;background:var(--bg);border-block:2px solid var(--ink)}
+.lens .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-block:10px}
+.lens .lbl{font-weight:600;color:var(--grey)}
+.seg{display:grid;grid-template-columns:repeat(4,auto);border:2px solid var(--ink)}
+.seg button{font:inherit;font-weight:700;font-stretch:112%;min-height:44px;padding:0 18px;border:0;border-inline-start:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button:first-child{border-inline-start:0}
+.seg button:hover{background:var(--soft)}
+.seg button[aria-pressed=true]{background:#e4002b;color:#fff}
+@media(max-width:520px){.seg button{font-size:14px;padding:0 9px}.lens .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+</style>
+<div class="lens"><div class="wrap">
+  <span class="lbl" id="lens-label">See my work through</span>
+  <div class="seg" role="group" aria-labelledby="lens-label">
+    <button type="button" id="lens-all" data-lens="all" aria-pressed="true">All</button>
+    <button type="button" id="lens-engineering" data-lens="engineering" aria-pressed="false">Engineering</button>
+    <button type="button" id="lens-data" data-lens="data" aria-pressed="false">Data</button>
+    <button type="button" id="lens-governance" data-lens="governance" aria-pressed="false">Governance</button>
+  </div>
+</div></div>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 56px;padding-block:44px 52px}
+.figs{display:grid;gap:26px;align-content:start}
+.fig .num{font-size:clamp(56px,7.6vw,94px)}
+.fig p{margin:6px 0 0;max-width:30ch;color:var(--grey)}
+.intro h2{font-size:clamp(30px,3.6vw,46px);max-width:22ch}
+.intro p{font-size:17px;max-width:62ch;margin:20px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--ink);padding:4px 10px;font-size:14px;font-weight:600}
+@media(max-width:760px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 36px}
+  .intro{order:-1}
+  .figs{gap:14px}
+  .fig{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:14px;align-items:baseline;border-top:1px solid var(--rule);padding-top:12px}
+  .fig .num{font-size:clamp(32px,10vw,42px)}
+  .fig p{margin:0}
+}
+</style>
+<section class="hero" aria-label="Summary"><div class="wrap">
+  <div class="figs" id="figs"></div>
+  <div class="intro" aria-live="polite">
+    <h2 id="head">Data engineering, BI and regulatory reporting in higher education</h2>
+    <p id="sum"></p>
+    <ul class="chips" id="skills"></ul>
+  </div>
+</div></section>
+
+<style>
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:18px 40px;padding-block:30px;border-top:2px solid var(--ink)}
+.row:first-child{border-top-width:0}
+.row .num{font-size:clamp(42px,5vw,64px)}
+.row .fn{margin:8px 0 0;color:var(--grey);max-width:26ch}
+.row h3{font-size:clamp(22px,2.2vw,28px)}
+.where{margin:6px 0 0;font-weight:600;color:var(--grey)}
+.tags{display:flex;flex-wrap:wrap;gap:4px 14px;margin:10px 0 0;padding:0;list-style:none;font-size:14px;font-weight:700}
+.tags .on{color:var(--red)}
+.txt{margin:14px 0 0}
+.angle{margin:12px 0 0;font-weight:500}
+.angle b{color:var(--red)}
+.need{margin:12px 0 0;color:var(--red);font-weight:700;font-size:14px}
+.lk{margin:12px 0 0;font-weight:700}
+.vis img{display:block;width:100%;height:auto;border:2px solid var(--ink)}
+.shot{aspect-ratio:16/10;display:grid;place-content:center;gap:6px;padding:18px;text-align:center;border:2px dashed var(--grey);background:repeating-linear-gradient(-45deg,var(--soft) 0 10px,transparent 10px 20px);color:var(--grey);font-size:14px}
+.shot b{color:var(--ink);font-size:15px}
+.also{margin:40px 0 0;font-size:22px}
+.mini{border-top:1px solid var(--rule)}
+.mini:last-child{border-bottom:1px solid var(--rule)}
+.mini summary{min-height:44px;padding:12px 0;cursor:pointer;display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline}
+.mini summary{list-style:none}
+.mini summary::-webkit-details-marker{display:none}
+.mini summary::before{content:'+';color:var(--red);font-weight:800;font-size:20px;width:14px}
+.mini[open] summary::before{content:'−'}
+.mini .mt{font-stretch:112%;font-weight:800;font-size:19px}
+.mini .mw{color:var(--grey);font-weight:600}
+.mini .mtags{font-size:14px;font-weight:700;color:var(--grey)}
+.mini .txt{margin:0 0 16px;max-width:70ch}
+.novis>div:nth-child(2){grid-column:2/-1;max-width:70ch}
+@media(max-width:900px){.row{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.row .vis{grid-column:1/-1}}
+@media(max-width:600px){.novis>div:nth-child(2){grid-column:auto}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:12px}.row .fn{max-width:none}}
+</style>
+<section class="sec" id="work"><div class="wrap">
+  <h2 id="work-head">Selected work</h2>
+  <div id="list"></div>
+  <div id="rest" hidden>
+    <h3 class="also">Also in my work</h3>
+    <div id="others"></div>
+  </div>
+</div></section>
+
+<style>
+.flow{font-size:14px}
+.st{border:2px solid var(--ink);padding:8px 12px;background:var(--bg)}
+.st b{display:block;font-stretch:112%;font-size:15px}
+.st small{color:var(--grey);font-size:13px}
+.ar{color:var(--red);font-weight:800;text-align:center;line-height:1;padding:5px 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.bars{border-top:2px solid var(--ink)}
+.br{display:grid;grid-template-columns:minmax(0,6.5rem) minmax(0,1fr) auto;align-items:center;gap:12px;padding-block:12px;border-bottom:1px solid var(--rule);font-size:14px;font-weight:600}
+.br i{display:block;height:24px;width:var(--w);background:var(--ink)}
+.br:last-child i{background:var(--red)}
+.br b{font-stretch:112%;font-size:16px}
+.cap{font-size:13px;color:var(--grey);margin:8px 0 0}
+.code{border:2px solid var(--ink)}
+.codebar{display:flex;justify-content:space-between;align-items:center;padding:0 0 0 12px;border-bottom:2px solid var(--ink);font-size:14px;font-weight:700}
+.copy{font:inherit;font-weight:700;min-height:44px;padding:0 16px;border:0;border-inline-start:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.copy:hover{background:var(--soft)}
+.code pre{margin:0;padding:16px 12px;overflow-x:auto;font:15px/1.4 ui-monospace,Menlo,Consolas,monospace}
+</style>
+<template id="v-platform">
+  <div class="flow" role="img" aria-label="Architecture: registry workbooks in Box go through a Python builder and S3 staging into Redshift Serverless, which feeds Power BI through a Lambda API and the HESA return through SQL and Python">
+    <div class="st"><b>Registry workbooks</b><small>held in Box</small></div>
+    <div class="ar">↓</div>
+    <div class="st"><b>Python builder</b><small>reconciles them into one schema</small></div>
+    <div class="ar">↓</div>
+    <div class="st"><b>S3 staging</b><small>purged after each load</small></div>
+    <div class="ar">↓</div>
+    <div class="st"><b>Redshift Serverless</b><small>eu-west-2, private schema</small></div>
+    <div class="split">
+      <div><div class="ar">↓</div><div class="st"><b>Lambda report API</b><small>authenticates via Secrets Manager</small></div><div class="ar">↓</div><div class="st"><b>Power BI</b><small>institutional dashboards</small></div></div>
+      <div><div class="ar">↓</div><div class="st"><b>SQL + Python</b><small>schema-compliant XML</small></div><div class="ar">↓</div><div class="st"><b>HESA return</b><small>statutory submission</small></div></div>
+    </div>
+  </div>
+</template>
+<template id="v-hesa">
+  <div class="bars" role="img" aria-label="Time to deliver the HESA student return: five months before, four in the first year, three in the second and six weeks in the third">
+    <div class="br"><span>Before</span><i style="--w:100%"></i><b>5 months</b></div>
+    <div class="br"><span>First year</span><i style="--w:80%"></i><b>4 months</b></div>
+    <div class="br"><span>Second year</span><i style="--w:60%"></i><b>3 months</b></div>
+    <div class="br"><span>Third year</span><i style="--w:30%"></i><b>6 weeks</b></div>
+  </div>
+  <p class="cap">Time to deliver the annual student return</p>
+</template>
+<template id="v-code">
+  <div class="code">
+    <div class="codebar"><span>Install from PyPI</span><button type="button" class="copy" data-copy="pip install accuclass-client">Copy</button></div>
+    <pre><code>pip install accuclass-client</code></pre>
+  </div>
+</template>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,10fr);gap:8px 40px;padding-block:24px;border-top:2px solid var(--ink);transition:color .2s}
+.job:first-of-type{border-top-width:0}
+.job .when{font-stretch:112%;font-weight:800;font-size:19px}
+.job h3{font-size:clamp(20px,2vw,24px)}
+.job .org{margin:4px 0 0;font-weight:600;color:var(--grey)}
+.job ul{margin:12px 0 0;padding-inline-start:18px;max-width:70ch}
+.job li+li{margin-top:4px}
+.job.off{color:var(--grey)}
+.edu{margin-top:36px;font-size:22px}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="career"><div class="wrap">
+  <h2>Career</h2>
+  <div id="jobs">
+    <article class="job" data-lenses="engineering data governance">
+      <div class="when">Nov 2023 – now</div>
+      <div><h3>Data and Compliance Manager</h3><p class="org">London Studio Centre</p>
+        <ul>
+          <li>Built and run the institution's data platform on AWS</li>
+          <li>Responsible for the full life cycle of all statutory data returns</li>
+          <li>Report management information to the senior management group, Academic Board and governors</li>
+          <li>Led the five-year strategic plan and the move to Power BI</li>
+        </ul></div>
+    </article>
+    <article class="job" data-lenses="data governance">
+      <div class="when">Jan 2020 – Nov 2023</div>
+      <div><h3>Course and Portfolio Manager (Market Intelligence)</h3><p class="org">Middlesex University</p>
+        <ul>
+          <li>Business-critical analysis identifying which programmes Middlesex should offer</li>
+          <li>Degree outcome gaps by IMD quintile and ethnicity; continuation and attainment against OfS standards</li>
+          <li>Tableau dashboards for the Strategy and Insight team; Python and Excel for cleaning and predictive modelling</li>
+          <li>Line managed the Course and Portfolio Officer</li>
+        </ul></div>
+    </article>
+    <article class="job" data-lenses="governance">
+      <div class="when">Aug 2016 – Jan 2020</div>
+      <div><h3>Education Policy Coordinator, earlier Academic Representation Officer</h3><p class="org">Oxford University Students' Union</p>
+        <ul>
+          <li>Coordinated the SU's education policy and briefed the SU team on UK education policy</li>
+          <li>Coordinated c.600 academic representatives and trained around 170 in person</li>
+          <li>Line managed student staff</li>
+        </ul></div>
+    </article>
+    <article class="job" data-lenses="governance">
+      <div class="when">Jun 2015 – Jun 2016</div>
+      <div><h3>President, Heythrop Students' Union (part-time)</h3><p class="org">Heythrop College, University of London</p>
+        <ul>
+          <li>Governor of the College; sat on the Forward Planning Group, a sub-group of governors working on future partnerships</li>
+          <li>Chaired the Union's Executive Committee and co-signed its £37,000 budget</li>
+          <li>Represented students on the Academic Board and the Learning and Teaching Assessment Committee</li>
+        </ul></div>
+    </article>
+  </div>
+  <h3 class="edu">Education</h3>
+  <article class="job" data-lenses="engineering data">
+    <div class="when">2022</div>
+    <div><h3>MSc Computer Science with Data Analytics, Merit</h3><p class="org">University of York</p></div>
+  </article>
+  <article class="job" data-lenses="governance">
+    <div class="when">2016</div>
+    <div><h3>BA (Hons) Philosophy, First class</h3><p class="org">Heythrop College, University of London</p></div>
+  </article>
+</div></section>
+
+<style>
+.foot{background:var(--ink);color:var(--bg);border-top-color:#e4002b}
+.foot .big{font-stretch:112%;font-weight:800;font-size:clamp(22px,3.4vw,38px);margin:20px 0 0;overflow-wrap:anywhere}
+.foot p{margin:10px 0 0}
+.foot .note{color:inherit;opacity:.75}
+</style>
+<footer class="sec foot" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p class="big"><a href="mailto:holdsworth2711@gmail.com">holdsworth2711@gmail.com</a></p>
+  <p>GitHub: <a href="https://github.com/Holsy312">github.com/Holsy312</a></p>
+  <p class="note">Screenshots on this site use made-up data. Built in plain HTML and hosted on GitHub Pages.</p>
+</div></footer>
+
+<style>
+.gal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.gal .wide{grid-column:1/-1}
+.gal .shot{aspect-ratio:4/3;font-size:13px;padding:10px}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:start;cursor:zoom-in}
+.zoom span{display:block;margin-top:6px;font-size:13px;font-weight:700;color:var(--grey)}
+.zoom:hover span{color:var(--red)}
+#viewer{width:min(96vw,1920px);max-width:none;max-height:94vh;padding:0;border:2px solid var(--ink);background:var(--bg);color:var(--ink)}
+#viewer::backdrop{background:rgb(0 0 0/.75)}
+.vbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-inline-start:14px;border-bottom:2px solid var(--ink);font-size:14px;font-weight:600}
+.vbar span{padding-block:8px}
+.vbar button{flex:none;font:inherit;font-weight:700;min-height:44px;padding:0 18px;border:0;border-inline-start:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.vimg{overflow:auto;max-height:calc(94vh - 52px)}
+.vimg img{display:block;margin:0 auto;max-width:100%;height:auto}
+.vimg img.pan{width:100%;min-width:900px;max-width:none}
+.big{grid-template-columns:minmax(0,4fr) minmax(0,10fr)}
+.big>div:first-child:empty{display:none}
+.big>div:nth-child(1){grid-column:1;grid-row:1}
+.big>div:nth-child(2){grid-column:1;grid-row:2}
+.big>div:first-child:empty+div{grid-row:1/span 2}
+.big>.vis{grid-column:2;grid-row:1/span 2}
+.vis>.car .slide img{aspect-ratio:var(--r,21/10);height:auto;object-position:center}
+.gal .wide .shot{aspect-ratio:auto;min-height:110px}
+.car{border:2px solid var(--ink)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.slide{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start;background:var(--soft)}
+.vis .slide img{width:100%;height:clamp(240px,24vw,320px);object-fit:contain;object-position:top center;border:0}
+.slide .zoom span{display:none}
+.slide figcaption{padding:8px 12px;font-size:13px;font-weight:600;color:var(--grey);background:var(--bg);border-top:2px solid var(--ink)}
+.cbar{display:flex;align-items:center;justify-content:space-between;border-top:2px solid var(--ink)}
+.cbar button{min-width:52px;min-height:44px;border:0;background:var(--bg);color:var(--ink);font:inherit;font-size:18px;font-weight:800;cursor:pointer}
+.cbar .prev{border-inline-end:2px solid var(--ink)}
+.cbar .next{border-inline-start:2px solid var(--ink)}
+.cbar button:hover:not(:disabled){background:var(--soft)}
+.cbar button:disabled{color:var(--rule);cursor:default}
+.cbar .count{font-size:13px;font-weight:700}
+@media(max-width:900px){.big{grid-template-columns:minmax(0,1fr)}.big>div:nth-child(1),.big>div:nth-child(2),.big>div:first-child:empty+div,.big>.vis{grid-column:1/-1;grid-row:auto}}
+@media(max-width:600px){.gal{grid-template-columns:minmax(0,1fr)}.vis .slide img{height:min(110vw,420px)}}
+</style>
+<dialog id="viewer">
+  <div class="vbar"><span id="vcap"></span><button type="button" id="vclose">Close</button></div>
+  <div class="vimg"><img id="vpic" alt=""></div>
+</dialog>
+
+<script>
+{
+/* ---------- Edit content here ---------- */
+
+const NAMES = {engineering: 'Engineering', data: 'Data', governance: 'Governance'};
+
+// What each lens says at the top of the page
+const LENSES = {
+  all: {
+    head: 'Data engineering, BI and regulatory reporting in higher education',
+    sum: "I'm Data and Compliance Manager at London Studio Centre, where I built and run the institution's data platform and deliver its statutory returns. Before that I spent nearly four years in market intelligence at Middlesex University. Pick a lens above to see the same work from one side.",
+    figs: [['6 weeks', 'to deliver the HESA student return, down from five months'],
+           ['Weekly', 'disengaged students flagged, rather than termly'],
+           ['340+', 'courses analysed for the Middlesex portfolio review']],
+    skills: ['Python', 'SQL', 'AWS', 'Power BI', 'Tableau', 'Statutory returns', 'Strategic planning']
+  },
+  engineering: {
+    head: 'Pipelines, warehouses and internal tools, built and run end to end',
+    sum: "I designed and built London Studio Centre's data platform on AWS on my own: Python ingestion, a Redshift warehouse and an authenticated reporting API. I also maintain an open-source Python client for our attendance system, published on PyPI.",
+    figs: [['1', 'warehouse behind both the statutory return and the dashboards'],
+           ['Daily', 'automated attendance feed, replacing manual downloads'],
+           ['6 weeks', 'to deliver the HESA return from the platform, down from five months']],
+    skills: ['Python', 'SQL', 'Redshift Serverless', 'Lambda', 'S3', 'Secrets Manager', 'PowerShell', 'Google Apps Script', 'XML schemas', 'PyPI packaging']
+  },
+  data: {
+    head: 'Dashboards and analysis that people act on every week',
+    sum: "I led London Studio Centre's move to Power BI and built the dashboards behind its strategic plan and student engagement monitoring. At Middlesex I analysed the whole course portfolio, and degree outcome gaps by deprivation and ethnicity.",
+    figs: [['Weekly', 'disengaged students flagged, rather than termly'],
+           ['340+', 'courses analysed at Middlesex'],
+           ['200+→5', 'data points per course, distilled into five key metrics']],
+    skills: ['Power BI', 'Tableau', 'Forecasting', 'Segmentation', 'SQL', 'Python', 'Power Query (M)', 'Excel', 'HESA, OfS and UCAS data']
+  },
+  governance: {
+    head: 'Statutory returns, strategy, and reporting to senior leaders and governors',
+    sum: "I'm responsible for the full life cycle of London Studio Centre's statutory data returns, and I report management information to the senior management group, Academic Board and governors. I led the institution's five-year strategic plan from conception through consultation to implementation.",
+    figs: [['6 weeks', 'to deliver the HESA student return, down from five months'],
+           ['5-year', 'strategic plan, led from conception to implementation'],
+           ['c.600', 'student representatives coordinated at Oxford SU']],
+    skills: ['HESA Data Futures', 'Graduate Outcomes', 'OfS regulatory framework', 'Strategic planning', 'Committee reporting', 'Data governance', 'Education policy']
+  }
+};
+
+// Which projects each lens shows, in order. Anything not listed drops to "Also in my work".
+const ORDER = {
+  all:         ['platform', 'hesa', 'powerbi', 'strategy', 'accuclass', 'attendance', 'apps', 'middlesex', 'msc', 'ai', 'qmeg'],
+  engineering: ['platform', 'accuclass', 'attendance', 'hesa', 'apps'],
+  data:        ['powerbi', 'attendance', 'middlesex', 'strategy', 'platform', 'msc', 'hesa'],
+  governance:  ['hesa', 'strategy', 'powerbi', 'apps', 'middlesex', 'ai', 'qmeg']
+};
+
+// Projects. vis is a built-in diagram ('platform', 'hesa', 'code'), {shot: 'what goes here'},
+// {img: 'img/file.png', alt: 'description'} once you have a screenshot (add full: 'img/big.png'
+// to open a larger version on click, cap: 'caption' inside a carousel), {carousel: [...]} of images
+// to swipe through, or {gallery: [...]} holding several of those. big: true gives a project a wide picture area.
+const WORK = [
+  {id: 'platform', title: 'Data platform on AWS', where: 'London Studio Centre',
+   fig: '1', fn: 'warehouse, two jobs: the statutory return and the dashboards',
+   text: 'A serverless platform in AWS eu-west-2 that I designed, built and run on my own. Python ingestion reconciles registry workbooks into one schema, staged through S3 into Redshift Serverless. Power BI reads through a Lambda API that authenticates against Secrets Manager, so it never connects to the warehouse directly.',
+   angle: {engineering: 'Loads run under a dedicated least-privilege service account, and S3 staging is purged after every COPY.',
+           data: 'One source of truth: the same tables feed the HESA return and the institutional dashboards.'},
+   vis: 'platform'},
+  {id: 'hesa', title: 'HESA student return (c25056)', where: 'London Studio Centre',
+   fig: '6 weeks', fn: 'to deliver, down from five months over three years',
+   text: 'Delivered from the same warehouse: queried in SQL, then converted by a custom Python script into the schema-compliant XML submission. Delivery time fell from five months to four in the first year, three in the second and six weeks in the third.',
+   angle: {governance: 'Responsible for the full life cycle of all statutory returns, including Graduate Outcomes and the Aggregate Offshore return.',
+           engineering: 'Built the XML generators for the Data Futures student return and the Graduate Outcomes schema.'},
+   vis: 'hesa'},
+  {id: 'powerbi', title: 'Move to Power BI', where: 'London Studio Centre',
+   fig: 'Weekly', fn: 'disengaged students identified, rather than termly',
+   text: "Led the institution's migration to Power BI, removing information bottlenecks so the welfare team can step in earlier."},
+  {id: 'strategy', title: 'Five-year strategic plan', where: 'London Studio Centre',
+   fig: '5-year', fn: 'plan, from conception through consultation to implementation',
+   text: "Led the introduction of the institution's strategic plan, and track its progress on a weekly performance dashboard, with some measures reporting live.",
+   angle: {data: 'The plan is measured, not just written: a weekly dashboard with live measures.'}},
+  {id: 'accuclass', title: 'accuclass-client, an open-source Python library', where: 'Personal project, with London Studio Centre approval',
+   fig: 'PyPI', fn: 'published open source, MIT licence',
+   text: "I ported the vendor's C# client for the AccuClass attendance system (Engineerica) to Python and published it on GitHub and PyPI. Engineerica are happy for it to exist as a community library.",
+   link: 'https://github.com/Holsy312/accuclass-client', linkText: 'github.com/Holsy312/accuclass-client',
+   vis: 'code'},
+  {id: 'attendance', title: 'Automated attendance pipeline', where: 'London Studio Centre',
+   fig: 'Daily', fn: 'refresh, replacing manual downloads',
+   text: 'A scheduled PowerShell job calls accuclass-client every day and feeds the Power BI attendance dashboard, so nobody downloads spreadsheets by hand any more.',
+   big: true,
+   vis: {carousel: [
+     {img: 'img/attendance-1.png', full: 'img/attendance-1.png', cap: 'Rolling 14-day absence rate, with last DIVA access by student',
+      alt: 'Power BI page with a line chart of the 14-day absence rate from October to December 2026, above tables of last DIVA access and absence by student. Students are made up.'},
+     {img: 'img/attendance-2.png', full: 'img/attendance-2.png', cap: 'Fortnight summary: students ranked by absence, searchable by surname',
+      alt: 'Power BI page listing students by absence percentage with a surname search, beside a bar chart splitting unknown absence (light blue) and office-recorded absence (dark blue), with absence notes below. Students are made up.'}]}},
+  {id: 'apps', title: 'Internal web apps for student services', where: 'London Studio Centre',
+   text: 'Google Apps Script web apps that replace PDFs and off-the-shelf tools: a confidential student welfare record with role-based access, an injury self-triage form with a staff dashboard and alerts, a timetable app, an induction assessment app, marking tools and the student survey.',
+   angle: {governance: 'Built around data protection: personal data stays in an institutional account approved for it, and access is limited by role.'},
+   big: true,
+   vis: {gallery: [
+     {img: 'img/app-timetable-crop.png', full: 'img/app-timetable.png',
+      alt: 'Timetable app: a week view filtered by year, company, tutor and room, with sessions laid out by studio. Tutor names are hidden.'},
+     {carousel: [
+       {img: 'img/app-triage-1.png', full: 'img/app-triage-1.png', cap: 'Injury triage: an immediate safety check comes first',
+        alt: 'Injury self-assessment form for students: name, student ID, then an immediate safety check with tick boxes'},
+       {img: 'img/app-triage-2.png', full: 'img/app-triage-2.png', cap: 'Body map: students tap to mark the exact area',
+        alt: 'Form section asking where the problem is, which side, and a front and back body map with one point marked'}]}]}},
+  {id: 'middlesex', title: 'Course portfolio review', where: 'Middlesex University',
+   fig: '340+', fn: 'courses analysed, 200+ data points each distilled into five key metrics',
+   text: 'Business-critical analysis identifying which programmes Middlesex should offer, built on HESA, OfS and UCAS data. I analysed degree outcome gaps by IMD quintile and ethnicity, and continuation and attainment against OfS standards.',
+   angle: {data: 'Forecast student numbers with ridge and lasso regression, and built Tableau dashboards for the Strategy and Insight team.',
+           governance: 'Outcome gaps by deprivation and ethnicity, benchmarked against the regulator, fed decisions on what to keep offering.'}},
+  {id: 'msc', title: 'MSc dissertation: are universities clusterable?', where: 'University of York, 2022',
+   fig: '126', fn: 'UK universities compared on 11 measures from HESA and league-table data',
+   text: "Used PCA, Gaussian mixture models, k-means and hierarchical clustering to test whether UK universities fall into distinct groups, on measures from entry tariff and NSS scores to REF results and graduate outcomes. They don't: the best-fitting model is a single cluster, so the sector is better seen as a continuum than as tiers.",
+   angle: {data: 'A by-product, a similarity score for any two universities, fed straight into my competitor analysis at Middlesex.'},
+   link: 'https://wonkhe.com/blogs/are-universities-even-clusterable', linkText: 'Read the write-up on Wonkhe: “Are universities even clusterable?”',
+   vis: {ratio: '3/2', carousel: [
+     {img: 'img/msc-pca.png', full: 'img/msc-pca.png', cap: 'First two principal components: no obvious groups',
+      alt: 'Scatter plot of universities on the first two principal components, forming one diffuse cloud with no separate groups'},
+     {img: 'img/msc-bic.png', full: 'img/msc-bic.png', cap: 'Gaussian mixture fit: BIC is lowest at a single cluster',
+      alt: 'AIC (red) and BIC (blue) scores for Gaussian mixture models with 1 to 126 clusters; BIC is lowest at one cluster and rises from there'},
+     {img: 'img/msc-dendrogram.png', full: 'img/msc-dendrogram.png', cap: 'Hierarchical clustering with complete linkage',
+      alt: 'Dendrogram from agglomerative hierarchical clustering with complete linkage, splitting into three coloured branches'}]}},
+  {id: 'ai', title: 'AI and academic misconduct policies', where: 'London Studio Centre',
+   text: "Consulted on, drafted and introduced London Studio Centre's new AI policy and academic misconduct policy, introducing a new viva voce. We presented the AI policy's design, implementation and evaluation at Middlesex University's Learning and Teaching Conference in July 2025, as part of the post-conference showcase.",
+   vis: {img: 'img/ai-policy-talk.jpg', full: 'img/ai-policy-talk.jpg',
+         alt: "Title slide of the talk 'Generative AI Policy: design, implementation and evaluation from a Middlesex accredited conservatoire', with a cartoon robot in a tutu dancing beside a worried ballet student"}},
+  {id: 'qmeg', title: 'Quality, Management and Enhancement Group (QMEG)', where: 'London Studio Centre',
+   text: "I compile the group's agenda and brief it on sector and compliance issues."}
+];
+
+/* ---------- Page logic ---------- */
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const LIST = ['engineering', 'data', 'governance'];
+const byId = Object.fromEntries(WORK.map(w => [w.id, w]));
+const tagsOf = w => LIST.filter(l => ORDER[l].includes(w.id));
+
+const pic = v => {
+  if (!v.img) return `<div class="shot"><b>Screenshot to add</b><span>${esc(v.shot)}</span></div>`;
+  const img = `<img src="${esc(v.img)}" alt="${esc(v.alt || '')}" loading="lazy">`;
+  return v.full ? `<button type="button" class="zoom" data-full="${esc(v.full)}" data-alt="${esc(v.alt || '')}">${img}<span>View full size</span></button>` : img;
+};
+
+const car = (list, ratio) => `<div class="car"${ratio ? ` style="--r:${esc(ratio)}"` : ''}>
+  <div class="track" tabindex="0" role="group" aria-label="Screenshots: swipe or use the arrow keys">${list.map(s => `<figure class="slide">${pic(s)}<figcaption>${esc(s.cap || '')}</figcaption></figure>`).join('')}</div>
+  <div class="cbar"><button type="button" class="prev" aria-label="Previous screenshot">←</button><span class="count">1 of ${list.length}</span><button type="button" class="next" aria-label="Next screenshot">→</button></div>
+</div>`;
+
+const visual = v => {
+  if (!v) return '';
+  if (typeof v === 'string') return $('v-' + v).innerHTML;
+  if (v.gallery) return `<div class="gal">${v.gallery.map(g => `<div class="${g.wide ? 'wide' : ''}">${g.carousel ? car(g.carousel) : pic(g)}</div>`).join('')}</div>`;
+  if (v.carousel) return car(v.carousel, v.ratio);
+  return pic(v);
+};
+
+const syncCar = t => {
+  const n = t.children.length, i = Math.round(t.scrollLeft / (t.clientWidth || 1));
+  const c = t.closest('.car');
+  c.querySelector('.count').textContent = `${i + 1} of ${n}`;
+  c.querySelector('.prev').disabled = i <= 0;
+  c.querySelector('.next').disabled = i >= n - 1;
+};
+
+const full = (w, lens) => `<article class="row${w.vis ? '' : ' novis'}${w.big ? ' big' : ''}" id="w-${esc(w.id)}">
+  <div>${w.fig ? `<div class="num">${esc(w.fig)}</div><p class="fn">${esc(w.fn)}</p>` : ''}</div>
+  <div>
+    <h3>${esc(w.title)}</h3>
+    <p class="where">${esc(w.where)}</p>
+    <ul class="tags">${tagsOf(w).map(t => `<li class="${t === lens ? 'on' : ''}">${NAMES[t]}</li>`).join('')}</ul>
+    ${w.needed ? `<p class="need">Details to add${typeof w.needed === 'string' ? ': ' + esc(w.needed) : ''}</p>` : ''}
+    <p class="txt">${esc(w.text)}</p>
+    ${w.angle && w.angle[lens] ? `<p class="angle"><b>${NAMES[lens]}:</b> ${esc(w.angle[lens])}</p>` : ''}
+    ${w.link ? `<p class="lk"><a href="${esc(w.link)}">${esc(w.linkText)}</a></p>` : ''}
+  </div>
+  ${w.vis ? `<div class="vis">${visual(w.vis)}</div>` : ''}
+</article>`;
+
+const mini = w => `<details class="mini"><summary><span class="mt">${esc(w.title)}</span><span class="mw">${esc(w.where)}</span><span class="mtags">${tagsOf(w).map(t => NAMES[t]).join(' · ')}</span></summary><p class="txt">${esc(w.text)}</p></details>`;
+
+const setLens = raw => {
+  const lens = LENSES[raw] ? raw : 'all';
+  const d = LENSES[lens];
+  $('head').textContent = d.head;
+  $('sum').textContent = d.sum;
+  $('figs').innerHTML = d.figs.map(([n, t]) => `<div class="fig"><div class="num">${esc(n)}</div><p>${esc(t)}</p></div>`).join('');
+  $('skills').innerHTML = d.skills.map(s => `<li>${esc(s)}</li>`).join('');
+  document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lens === lens)));
+  const shown = ORDER[lens].map(id => byId[id]).filter(Boolean);
+  const rest = lens === 'all' ? [] : WORK.filter(w => !ORDER[lens].includes(w.id));
+  $('work-head').textContent = lens === 'all' ? 'Selected work' : NAMES[lens] + ' work';
+  $('list').innerHTML = shown.map(w => full(w, lens)).join('');
+  $('others').innerHTML = rest.map(mini).join('');
+  $('rest').hidden = !rest.length;
+  document.querySelectorAll('.job').forEach(j => j.classList.toggle('off', lens !== 'all' && !j.dataset.lenses.split(' ').includes(lens)));
+  document.querySelectorAll('.track').forEach(syncCar);
+};
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const step = (t, dir) => {
+  const i = Math.max(0, Math.min(t.children.length - 1, Math.round(t.scrollLeft / t.clientWidth) + dir));
+  t.scrollTo({left: i * t.clientWidth, behavior: reduce.matches ? 'auto' : 'smooth'});
+};
+document.addEventListener('click', e => {
+  const b = e.target.closest('.cbar button');
+  if (b) step(b.closest('.car').querySelector('.track'), b.classList.contains('next') ? 1 : -1);
+});
+document.addEventListener('keydown', e => {
+  const t = e.target.closest && e.target.closest('.track');
+  if (!t || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
+  e.preventDefault();
+  step(t, e.key === 'ArrowRight' ? 1 : -1);
+});
+document.addEventListener('scroll', e => {
+  if (e.target instanceof Element && e.target.classList.contains('track')) syncCar(e.target);
+}, true);
+
+document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+  const l = b.dataset.lens;
+  if (l === 'all') {
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { location.hash = ''; }
+    setLens('all');
+  } else if (location.hash === '#' + l) {
+    setLens(l);
+  } else {
+    location.hash = l;
+  }
+}));
+addEventListener('hashchange', () => setLens(location.hash.slice(1)));
+
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  $(a.dataset.go).scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth'});
+}));
+
+const viewer = $('viewer');
+document.addEventListener('click', e => {
+  const z = e.target.closest('.zoom');
+  if (!z) return;
+  $('vpic').classList.remove('pan');
+  $('vpic').onload = () => $('vpic').classList.toggle('pan', $('vpic').naturalWidth > 1200);
+  $('vpic').src = z.dataset.full;
+  $('vpic').alt = z.dataset.alt;
+  $('vcap').textContent = z.dataset.alt;
+  viewer.showModal();
+});
+$('vclose').addEventListener('click', () => viewer.close());
+viewer.addEventListener('click', e => { if (e.target === viewer) viewer.close(); });
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('.copy');
+  if (!b) return;
+  navigator.clipboard.writeText(b.dataset.copy)
+    .then(() => { b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Copy'; }, 1500); })
+    .catch(() => { b.textContent = 'Copy failed'; });
+});
+
+setLens(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
